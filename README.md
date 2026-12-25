@@ -1,4 +1,17 @@
-#  WhatsApp Restaurant Platform
+# WhatsApp Restaurant Platform
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+## Highlights
+
+| Area | Features |
+|---|---|
+| **Ordering** | Button-driven WhatsApp flows, multi-branch entry, cart and checkout |
+| **Payments** | Cash on delivery and Razorpay, GST-style PDF invoices |
+| **Growth** | Coupons, loyalty points, broadcasts, WhatsApp templates |
+| **Operations** | Live order board, live chat handover, POS screen, display devices, audit log |
+| **Builders** | Bot, flow and home builders, media library |
+| **Platform** | Multi-tenant, role-based access, feature packages, demo mode |
 
 A multi-tenant WhatsApp ordering platform: onboard a restaurant from the admin dashboard,
 and its WhatsApp bot works automatically off that restaurant's own configuration — menu,
@@ -8,8 +21,8 @@ hardcoded in the backend.
 **Phase 1** (core ordering loop), **Phase 2** (coupons/loyalty, Razorpay, rule-based
 AI/NLU + human handover, invoicing, WebSocket live updates), and **Phase 3** (button-only
 multi-branch bot entry -- see below) are all built. Still deferred: Stripe/PhonePe/UPI,
-PDF/thermal printing beyond the basic invoice, the visual drag-drop flow builder, SMS,
-CI/CD, and production hardening (rate limiting, RLS policies, secrets manager).
+PDF/thermal printing beyond the basic invoice, SMS,
+CI/CD, and further production hardening (RLS policies, secrets manager).
 
 ## Architecture
 
@@ -244,6 +257,10 @@ python scripts/smoke_test.py
 
 ## Deferred to later phases
 
-Stripe/PhonePe/UPI gateways, thermal printer (ESC/POS) support, the visual drag-drop flow
-builder, SMS (Twilio), CI/CD, and production hardening (rate limiting, Postgres RLS
+Stripe/PhonePe/UPI gateways, thermal printer (ESC/POS) support,
+SMS (Twilio), CI/CD, and further production hardening (Postgres RLS
 policies, a real secrets manager, Redis pub/sub fan-out for multi-process WebSockets).
+
+---
+
+Built by [Daksh Prajapati](https://github.com/daxp5448)
